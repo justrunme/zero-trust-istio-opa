@@ -24,7 +24,7 @@ spec:
       serviceAccountName: backend
       containers:
       - name: backend
-        image: httpd:2.4.71
+        image: httpd:2.4.72
         ports:
         - containerPort: 80
 ---
